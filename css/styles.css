@@ -1,3 +1,4 @@
+
 /* CSS Reset */
 body, header, nav, main, footer, img, h1, ul, section, aside, figure, figcaption {
     margin: 0;
@@ -10,9 +11,11 @@ img {
     max-width: 100%;
     display: block;
 }
+
 * {
     box-sizing: border-box;
 }
+
 /* Style rules for header content */
 header {
     text-align: center;
@@ -75,9 +78,11 @@ main p {
     background-color: #c0caf7;
     padding: 1% 2%;
 }
+
 #info ul {
     margin-left: 10%;
 }
+
 .tel-link {
     background-color: #373684;
     padding: 2%;
@@ -105,6 +110,7 @@ main p {
     width: 95%;
     height: 50%;
 }
+
 /* Style rules for the table */
 table {
     border: 1px solid #373684;
@@ -133,6 +139,7 @@ th {
 tr:nth-child(odd) {
     background-color: #b7b7e1;
 }
+
 /* Style rules for footer content */
 footer {
     text-align: center;
@@ -143,8 +150,9 @@ footer {
 footer a {
     color: #4645a8;
     text-decoration: none;
+}
 
-    /* Style rules for instructors */
+/* Style rules for instructors */
 aside {
     text-align: center;
     font-size: 1.5em;
@@ -152,13 +160,15 @@ aside {
     color: #373684;
     text-shadow: 3px 3px 10px #8280cb;
 }
-    figure {
+
+figure {
     position: relative;
     max-width: 275px;
     margin: 2% auto;
     border: 8px solid #373684;
 }
-    figcaption {
+
+figcaption {
     position: absolute;
     bottom: 0;
     background: rgba(55, 54, 132, 0.7);
@@ -170,7 +180,7 @@ aside {
     font-size: 1.5em;
     font-weight: bold;
 }
-}
+
 .tab-desk {
     display: none;
 }
