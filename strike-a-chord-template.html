@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strike a Chord | Page Template</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            color: #222;
+            background: #e5e9fc;
+            font-family: Roboto, Arial, sans-serif;
+            line-height: 1.6;
+        }
+        header {
+            padding: 1.5rem;
+            text-align: center;
+            color: #fff;
+            background: #373684;
+        }
+        header h1 {
+            margin: 0;
+            font-family: "DM Serif Display", Georgia, serif;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            padding: 1rem;
+            background: #d1d5e9;
+        }
+        nav a {
+            color: #24235f;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        nav a:hover, nav a:focus { text-decoration: underline; }
+        main {
+            width: min(92%, 1000px);
+            min-height: 55vh;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #fff;
+            border-radius: 8px;
+        }
+        main h2 {
+            color: #373684;
+            font-family: "DM Serif Display", Georgia, serif;
+        }
+        footer {
+            padding: 1.25rem;
+            text-align: center;
+            color: #fff;
+            background: #373684;
+        }
+        footer a { color: #fff; }
+        @media (max-width: 600px) {
+            main { padding: 1.25rem; }
+            nav { gap: .8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Strike a Chord</h1>
+        <p>Music lessons for everyone</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="instructors.html">Instructors</a>
+        <a href="rentals.html">Rentals</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <h2>Page Heading</h2>
+        <p>Place the main content for this page in this section.</p>
+    </main>
+
+    <footer>
+        <p>Contact us at <a href="mailto:lessons@strikeachord.net">lessons@strikeachord.net</a></p>
+        <p>&copy; 2026 Strike a Chord. All rights reserved.</p>
+    </footer>
+</body>
+</html>
